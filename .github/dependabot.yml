@@ -7,6 +7,14 @@ updates:
     groups:
       dev-dependencies:
         dependency-type: development
+    ignore:
+      # typescript-eslint supports TypeScript only up to 6.0.x (peer range ">=4.8.4 <6.1.0").
+      # Lift this once a typescript-eslint release accepts TypeScript 6.1 or 7.
+      - dependency-name: typescript
+        versions: [">=6.1.0"]
+      # The app builds and tests on Node 22 (.nvmrc, engines), so the Node types stay on 22.x.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
