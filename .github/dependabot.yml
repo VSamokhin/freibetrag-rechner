@@ -7,6 +7,14 @@ updates:
     groups:
       dev-dependencies:
         dependency-type: development
+    ignore:
+      # "typescript" is an alias of @typescript/typescript6: typescript-eslint needs the TypeScript 6 API,
+      # which TypeScript 7 does not have yet. Type checking itself runs on TypeScript 7 (@typescript/native).
+      - dependency-name: "@typescript/typescript6"
+        update-types: ["version-update:semver-major"]
+      # The app builds and tests on Node 22 (.nvmrc, engines), so the Node types stay on 22.x.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

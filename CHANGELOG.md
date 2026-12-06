@@ -18,6 +18,11 @@ and versions follow `major.minor.build`, where the build part is derived from th
 
 - The version moved from the "Saved on this device only" line into the legal footer. That line is gone, as the
   privacy note now says the same.
+- Development tools updated (SOA-119): type checking runs on TypeScript 7 (the native compiler), while
+  typescript-eslint keeps the TypeScript 6 API (`typescript` is an alias of `@typescript/typescript6`) until it
+  supports TypeScript 7. Also secretlint 14 and the latest ESLint, typescript-eslint, Prettier, Vitest and jsdom.
+  Patched `minimatch` (11.0.10) and `cross-spawn` (7.1.2) close the `npm audit` findings. Dependabot skips major
+  updates of `@typescript/typescript6` and `@types/node` (the app runs on Node 22).
 
 ## [0.6.0] - 2026-11-11
 
