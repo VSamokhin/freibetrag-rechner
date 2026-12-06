@@ -28,6 +28,9 @@ latest releases too (Dependabot proposes the updates weekly).
   `public/index.html` with `data-i18n` (text), `data-i18n-label` (aria-label), `data-i18n-placeholder`
   and `data-i18n-title`. Check new German text at 320 px width: it is often longer than the English.
 - No `innerHTML` or `eval`; the page ships a strict Content Security Policy.
+- Two TypeScripts: `npm run typecheck` uses TypeScript 7 (`@typescript/native`); `typescript` is an alias of
+  `@typescript/typescript6`, the TypeScript 6 API that typescript-eslint needs. Drop the alias once
+  typescript-eslint supports TypeScript 7.
 
 ## Branches, pull requests and shipping (Viktor, 2026-11-22)
 

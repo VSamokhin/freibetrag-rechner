@@ -90,7 +90,7 @@ npm run verify     # run every gate (the same as the pre-commit hook and CI)
 | `npm run build`         | Bundles `src/` with esbuild and copies `public/` into `dist/`           |
 | `npm run format:check`  | Prettier formatting check (`npm run format` fixes it)                   |
 | `npm run lint`          | ESLint with typescript-eslint (strict, type-checked) and security rules |
-| `npm run typecheck`     | TypeScript in strict mode                                               |
+| `npm run typecheck`     | TypeScript 7 (native compiler) in strict mode                           |
 | `npm run test:coverage` | Vitest unit and DOM tests, failing below the coverage thresholds        |
 | `npm run secrets`       | secretlint scan for committed credentials                               |
 | `npm run audit`         | `npm audit` failing on moderate or higher vulnerabilities               |
